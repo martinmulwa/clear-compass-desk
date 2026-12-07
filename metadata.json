@@ -1,0 +1,6 @@
+{
+  "name": "Clear Compass Desk",
+  "description": "Research advisory, proposals, theses, data analysis, and SME website development by Lucas Ruwah in Parklands, Nairobi, serving students and SMEs across Kenya and abroad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
